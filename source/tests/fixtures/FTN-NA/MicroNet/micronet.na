@@ -1,0 +1,26 @@
+## Updated 11 May 2026
+##
+## NOTE: All areas are real name/alias except where noted.
+##
+## MIN_ADMIN is [SYSOPS ONLY] [REAL NAMES ONLY]
+## MIN_BBSADS and MIN_GENAN are [READ ONLY TO USERS]
+## L618_SYS is [LEAGUE SYSOPS ONLY] [REAL NAMES ONLY]
+## L618_SCR is [PUBLIC/READ ONLY]
+##
+MIN_ADMIN      Micronet Administration
+MIN_BBS        BBS Chat
+MIN_BBSADS     BBS Ads
+MIN_CHAT       General Network Chatter
+MIN_COOKING    Cooking Chat
+MIN_COMP       Computer Support/Help/Discussion
+MIN_DEBATE     Current Events/Friendly Debate (18+ please)
+MIN_FILEFIND   Filefind Echo
+MIN_GAMES      Games N' Things
+MIN_GENAN      General Announcements (New files, etc.)
+MIN_HAM        Amateur Radio Chat
+MIN_PB         Official ProBoard BBS Support
+MIN_TEST       "Test" Message Area
+MIN_WEATHER    How's The Weather?
+L618_SYS       Micronet IBBS League 618 Sysops
+L618_SCR       Micronet IBBS League 618 Scores
+L618_PLY       Micronet IBBS League 816 Chat

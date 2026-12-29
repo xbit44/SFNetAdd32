@@ -1,0 +1,20 @@
+SFNetAdd32 v0.4b Beta 1 - Known Limitations
+============================================
+
+* Multi-link CFG reading is implemented, but Wizard Mode does not yet ask which
+  named link owns a newly imported .NA list.
+* The final SFMCONF-to-CFG AREA ownership cross-check is not yet integrated into
+  the Wizard commit flow.
+* The beta does not yet generate the final copy-and-paste AREA additions for a
+  new network.
+* SFNetAdd32 does not change, replace, rename, or patch the production
+  SFTOSS32.CFG.
+* It does not send AreaFix or FileFix requests.
+* It does not automatically convert a legacy single-link CFG into named link
+  blocks.
+* Remote process detection sees processes only on the computer running the EXE.
+  Remote nodes and mailers must be stopped manually on the BBS host.
+* A no-password link must omit PKTPW completely. A present but blank PKTPW line
+  is a configuration error.
+* Automatic production CFG writing, packet-password editing, packet processing,
+  and message-base packing are outside this beta's scope.

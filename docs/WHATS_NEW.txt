@@ -1,0 +1,21 @@
+SFNetAdd32 v0.4b Beta 1 - What's New
+====================================
+
+* Added read-only SFToss32 v1.07 multi-link CFG parsing.
+* Retained legacy flat single-link CFG support as the implicit DEFAULT link.
+* Detects named [LINK ...] sections case-insensitively.
+* Displays each link's address, hub, outbound directory, NetMail zone rules,
+  AREA tags, AREA count, and password state.
+* Reports packet passwords only as set or none.
+* Never displays or exports clear-text packet-password values.
+* Correctly treats an omitted PKTPW as no password and a blank PKTPW as an error.
+* Detects duplicate or conflicting link names, addresses, hubs, output paths,
+  zone rules, and AREA ownership.
+* Preserves unknown directives and reports their source line numbers.
+* Imports CONFDIR, MSGDIR, and explicit or derived WORKDIR only after a clean
+  parse.
+* Leaves the production SFTOSS32.CFG completely unchanged.
+* Keeps the proven Wizard Mode and append-only SFMCONF.DAT writer intact.
+* Fixed XP text ghosting and overprinting in scrolling read-only output windows.
+* Cleaned the public beta package so installation and first use are immediately
+  clear while technical material remains available under docs and source.

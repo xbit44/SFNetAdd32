@@ -1,0 +1,43 @@
+ICE                 (TCN) Sysop (sysop only)
+I_SECURITY          (TCN) Security (sysop only)
+I_INET_SYS          (TCN) Internet Feed Sysop Test (sysop only)
+I_FDN_SYS           (TCN) FDN Sysop (sysop only)
+I_TEST              (TCN) Sysop Test Area (sysop only)
+I_ADMIN             (TCN) Administration (director/host only)
+I_LIFE              (TCN) General Chat 
+I_A&E               (TCN) Arts and Entertainment
+I_ICE_BBS           (TCN) BBS Promo's     
+I_BBS_SETUP         (TCN) BBS Setup
+I_BOOKWORM          (TCN) Books & Literature Discussion
+I_CHEF              (TCN) Chef's Table
+I_CLUBS             (TCN) Clubs and Organizations
+I_COOL_DEALS        (TCN) Trade
+I_CURRENTAFFAIRS    (TCN) Politics and Debate
+I_DEEP_THOUGHT      (TCN) Deep Thought
+I_DOOR_GAMES        (TCN) Door Games
+I_FAMILY            (TCN) Family Issues
+I_FILE              (TCN) Files   
+I_GAMES             (TCN) Gaming
+I_HOBBY             (TCN) Hobbies
+I_HOME              (TCN) House & Home
+I_HUMOUR            (TCN) Humour and Top Ten Lists
+I_INFO              (TCN) Info Channel
+I_INTERNET          (TCN) Internet Help & Sites
+I_MUSIC             (TCN) Music
+I_OP_SYS            (TCN) Operating Systems
+I_OTHER_NETS        (TCN) Other Networks
+I_OUTDOORS          (TCN) Outdoors
+I_PETS              (TCN) Pets
+I_PLUME             (TCN) Nom de Plume
+I_PROGRAMMERS       (TCN) Programming
+I_ICE_SF            (TCN) Science Fiction 
+I_SOFTWARE          (TCN) Software
+I_SPORTS            (TCN) Sports
+I_ICE_TECH          (TCN) Technical Echo
+I_TV                (TCN) Television
+I_VIE               (TCN) Causerie Generale (French Chatter)
+I_WHEELS            (TCN) Cars, Trucks & Motorcycles
+I_YOUTH             (TCN) Youth
+
+TCNPACK             (TCN) Information Package Filearea
+TCN-LIST            (TCN) Nodelist Filearea

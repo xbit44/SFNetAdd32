@@ -1,0 +1,12 @@
+/SFNetAdd32.exe
+/SFNetAdd32.cfg
+/SFNetAdd32.log
+/source/build/
+__pycache__/
+*.pyc
+*.BSY
+/WORK/
+/MESSAGE/
+/SFNODE.DAT
+/SFMCONF.DAT
+/SFTOSS32.CFG
