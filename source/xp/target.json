@@ -1,0 +1,107 @@
+{
+  "name": "SFNetAdd32",
+  "exe": "build/SFNetAdd32.exe",
+  "build": "bash build.sh",
+  "tests": "sh xp/test.sh",
+  "inputs": [
+    "src",
+    "build_support",
+    "build.sh",
+    "resources",
+    "tests",
+    "SFNetAdd32-profiles.ini"
+  ],
+  "subsystem": 2,
+  "dynamic_base": false,
+  "sections": [
+    ".text",
+    ".rdata",
+    ".data",
+    ".rsrc",
+    ".reloc"
+  ],
+  "imports": {
+    "COMCTL32.DLL": [
+      "InitCommonControlsEx"
+    ],
+    "COMDLG32.DLL": [
+      "GetOpenFileNameA",
+      "GetSaveFileNameA"
+    ],
+    "GDI32.DLL": [
+      "GetStockObject",
+      "SetBkMode",
+      "SetTextColor"
+    ],
+    "KERNEL32.DLL": [
+      "CloseHandle",
+      "CopyFileA",
+      "CreateDirectoryA",
+      "CreateFileA",
+      "CreateToolhelp32Snapshot",
+      "DeleteFileA",
+      "ExitProcess",
+      "FindClose",
+      "FindFirstFileA",
+      "FindNextFileA",
+      "FlushFileBuffers",
+      "GetDiskFreeSpaceExA",
+      "GetFileAttributesA",
+      "GetFileSizeEx",
+      "GetFullPathNameA",
+      "GetLocalTime",
+      "GetModuleFileNameA",
+      "GetModuleHandleA",
+      "GetProcessHeap",
+      "HeapAlloc",
+      "HeapFree",
+      "MoveFileExA",
+      "Process32First",
+      "Process32Next",
+      "ReadFile",
+      "SetFilePointer",
+      "WriteFile"
+    ],
+    "OLE32.DLL": [
+      "CoInitializeEx",
+      "CoTaskMemFree",
+      "CoUninitialize"
+    ],
+    "SHELL32.DLL": [
+      "SHBrowseForFolderA",
+      "SHGetPathFromIDListA"
+    ],
+    "USER32.DLL": [
+      "CreateWindowExA",
+      "DefWindowProcA",
+      "DispatchMessageA",
+      "EnableWindow",
+      "GetClassNameA",
+      "GetClientRect",
+      "GetMessageA",
+      "GetSysColor",
+      "GetSysColorBrush",
+      "GetWindowTextA",
+      "GetWindowTextLengthA",
+      "LoadCursorA",
+      "LoadIconA",
+      "LoadImageA",
+      "MessageBoxA",
+      "MoveWindow",
+      "PostQuitMessage",
+      "RedrawWindow",
+      "RegisterClassExA",
+      "SendMessageA",
+      "SetFocus",
+      "SetWindowTextA",
+      "ShowWindow",
+      "TranslateMessage",
+      "UpdateWindow"
+    ]
+  },
+  "resources": {
+    "resources/SFNetAdd32-icon-source.png": "dca2b2afbbf4b49b610fd7b19136b690320605da09556dd8194e531c890a19dc",
+    "resources/SFNetAdd32.ico": "1944b8536c39620d3cfb88e1647395a5300ef28b9f7ec1caa9ed2bfd69f7361c",
+    "resources/SFNetAdd32.res": "17d532daed9fa39f0e53f1d0ebb62fe0ea78ea81de741b29058e7672577b9dd0"
+  }
+}

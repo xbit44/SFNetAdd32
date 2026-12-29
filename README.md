@@ -1,5 +1,9 @@
 # SFNetAdd32 v0.4b Beta 1
 
+> For future builds, use the [XP build procedure](source/xp/README.md)
+> and [Windows tests](source/README_BUILDING.md#future-win32-builds). The version,
+> hashes and release results below refer to the published beta.
+
 Add message conferences to Spitfire v3.7 from an FTN `.NA` file. Wizard Mode
 walks you through node selection, inspection, backups and a dry run. New
 conferences go at the end of each configured node's `SFMCONF.DAT`.

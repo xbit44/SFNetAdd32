@@ -1,6 +1,41 @@
-# Building SFNetAdd32 v0.4b Beta 1
+# Building SFNetAdd32
 
-## Toolchain
+## Future Win32 builds
+
+Follow the [common XP build procedure](xp/README.md). From the repository
+root with a populated LLVM cache, run the following command.
+
+```sh
+python3 -B source/xp/build.py "$HOME/sf-llvm17"
+```
+
+On a current Windows test host, replace RUN with the directory printed
+by the driver. Use PowerShell from the repository root. Compare the printed
+SHA-256 with the candidate's `build.json` before running the test.
+
+```powershell
+$candidate = '.\source\xp\out\RUN\SFNetAdd32.exe'
+Get-FileHash -LiteralPath $candidate -Algorithm SHA256
+& .\source\tests\test_windows.ps1 -Candidate $candidate
+```
+
+The driver verifies the committed PNG, ICO and RES hashes before using
+the existing RES. Regenerate the icon with Pillow only for an intentional
+art change. Review all three files and update the hashes together. The GUI
+keeps its original dynamic-base setting. Both debug and release builds run
+through the fixture checks. Only the release EXE is compared between builds.
+
+The Windows smoke test opens a private copy, checks the title and 16 profiles
+and closes it. On XP, use [the field tests](../docs/BETA_TESTING.txt) on
+disposable files. Inspect both CFG formats, resize populated reports, check
+duplicate tags and complete a wizard dry run. Stop before committing an append.
+
+Keep the XP test record for the exact candidate. The following notes
+describe the published beta. Use its tag to recover its original build tree.
+
+## Reference for SFNetAdd32 v0.4b Beta 1
+
+### Toolchain
 
 The supplied build script is intended for a Linux or Unix shell with:
 
@@ -32,7 +67,7 @@ Outputs are written to `source/build/`.
 - Conservative i386 code generation
 - MMX, SSE, and SSE2 disabled
 - ASLR disabled for XP loader compatibility
-- Normal build uses `/Brepro`
+- The tagged build used `/Brepro`. Future builds use `/timestamp:0`
 
 Compiler warning policy:
 

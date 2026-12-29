@@ -1,5 +1,9 @@
 # SFNetAdd32 v0.4b Beta 1 - SFToss32 v1.07 Multi-Link Parser
 
+> For future builds, use the [XP build procedure](xp/README.md)
+> and [Windows tests](README_BUILDING.md#future-win32-builds). The version,
+> hashes and release results below refer to the published beta.
+
 This source tree starts from the validated v0.4a Wizard Mode baseline and adds an
 isolated read-only SFTOSS32.CFG parser.
 
